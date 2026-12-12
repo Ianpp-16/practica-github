@@ -1,0 +1,7 @@
+CETIS 58
+Alumno: IAN AARON PELAEZ BLANCO
+Grupo: 5DM
+Especialidad: PROGRAMACIÓN
+
+Importancia de GitHub
+GitHub permite almacenar proyectos de programación en Internet, conservar el historial de cambios y colaborar con otras personas. También facilita compartir código y publicar páginas web mediante GitHub Pages.
